@@ -3,6 +3,7 @@
       "lib": [
          "es2023"
       ],
+      "esModuleInterop" : true,
       "target": "es2022",
       "module": "commonjs",
       "moduleResolution": "node",
